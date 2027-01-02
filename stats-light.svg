@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-labelledby="title">
+<title id="title">GitHub activity: 70 followers, 20 stars, 166 public repos, 361 contributions in the last 12 months.</title>
+<style>
+.fade-up{opacity:0;animation:fade-up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes fade-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.shimmer{animation:shimmer 6s ease-in-out infinite}
+@keyframes shimmer{0%{transform:translateX(-160px)}55%,100%{transform:translateX(var(--end))}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
+.eyebrow{font:400 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#a1a1a1;letter-spacing:1px}
+.value{font:600 36px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#0a0a0a;letter-spacing:-1.2px}
+.label{font:400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#666666}
+.best{font:400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#666666}
+.line{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .5s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.area{opacity:0;animation:appear 1.2s 1.6s ease forwards}
+.marker{opacity:0;animation:appear .6s 2.6s ease forwards}
+@keyframes appear{to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.line{stroke-dashoffset:0}}</style>
+<defs><linearGradient id="stats-sh" x1="0" x2="1"><stop offset="0" stop-color="#c6ff1a" stop-opacity="0"/><stop offset=".5" stop-color="#c6ff1a" stop-opacity=".9"/><stop offset="1" stop-color="#c6ff1a" stop-opacity="0"/></linearGradient>
+<clipPath id="stats-clip"><rect width="840" height="248" rx="12"/></clipPath>
+<linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c6ff1a" stop-opacity=".35"/><stop offset="1" stop-color="#c6ff1a" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="839" height="247" rx="12" fill="#ffffff" stroke="#e5e5e5"/>
+<g clip-path="url(#stats-clip)"><rect class="shimmer" style="--end:1000px;animation-delay:0s" width="160" height="1.5" fill="url(#stats-sh)"/></g>
+<text x="32" y="40" class="eyebrow">GITHUB ACTIVITY</text>
+<text x="808" y="40" text-anchor="end" class="eyebrow">LAST 12 MONTHS · UPDATED JAN 2, 2027</text>
+<g class="fade-up" style="animation-delay:0.10s"><text x="32" y="100" class="value">70</text><text x="32" y="124" class="label">Followers</text></g>
+<g class="fade-up" style="animation-delay:0.18s"><text x="232" y="100" class="value">20</text><text x="232" y="124" class="label">Stars</text></g>
+<g class="fade-up" style="animation-delay:0.26s"><text x="432" y="100" class="value">166</text><text x="432" y="124" class="label">Public repos</text></g>
+<g class="fade-up" style="animation-delay:0.34s"><text x="632" y="100" class="value">361</text><text x="632" y="124" class="label">Contributions</text></g>
+<line x1="32" y1="220.5" x2="808" y2="220.5" stroke="#e5e5e5" stroke-dasharray="2 4"/>
+<path class="area" d="M32.0 220.0 C34.5 216.3 41.9 201.3 46.9 198.1 C51.9 194.9 56.9 200.1 61.8 200.8 C66.8 201.5 71.8 199.2 76.8 202.2 C81.7 205.1 86.7 217.7 91.7 218.6 C96.7 219.5 101.6 208.6 106.6 207.7 C111.6 206.7 116.6 211.3 121.5 213.1 C126.5 215.0 131.5 220.5 136.5 218.6 C141.4 216.8 146.4 203.8 151.4 202.2 C156.4 200.6 161.3 207.7 166.3 209.0 C171.3 210.4 176.3 210.4 181.2 210.4 C186.2 210.4 191.2 208.8 196.2 209.0 C201.1 209.3 206.1 210.4 211.1 211.8 C216.1 213.1 221.0 217.9 226.0 217.3 C231.0 216.6 235.9 209.7 240.9 207.7 C245.9 205.6 250.9 207.2 255.8 204.9 C260.8 202.6 265.8 195.8 270.8 193.9 C275.7 192.1 280.7 192.6 285.7 193.9 C290.7 195.3 295.6 199.7 300.6 202.2 C305.6 204.7 310.6 206.1 315.5 209.0 C320.5 212.0 325.5 221.4 330.5 220.0 C335.4 218.6 340.4 201.7 345.4 200.8 C350.4 199.9 355.3 213.1 360.3 214.5 C365.3 215.9 370.3 209.5 375.2 209.0 C380.2 208.6 385.2 210.9 390.2 211.8 C395.1 212.7 400.1 215.7 405.1 214.5 C410.1 213.4 415.0 204.5 420.0 204.9 C425.0 205.4 429.9 218.2 434.9 217.3 C439.9 216.3 444.9 207.0 449.8 199.4 C454.8 191.9 459.8 169.5 464.8 172.0 C469.7 174.5 474.7 207.7 479.7 214.5 C484.7 221.4 489.6 214.3 494.6 213.1 C499.6 212.0 504.6 207.0 509.5 207.7 C514.5 208.3 519.5 215.9 524.5 217.3 C529.4 218.6 534.4 215.4 539.4 215.9 C544.4 216.3 549.3 219.3 554.3 220.0 C559.3 220.7 564.3 222.7 569.2 220.0 C574.2 217.3 579.2 205.4 584.2 203.5 C589.1 201.7 594.1 209.7 599.1 209.0 C604.1 208.3 609.0 197.6 614.0 199.4 C619.0 201.3 623.9 217.0 628.9 220.0 C633.9 223.0 638.9 219.3 643.8 217.3 C648.8 215.2 653.8 208.3 658.8 207.7 C663.7 207.0 668.7 211.1 673.7 213.1 C678.7 215.2 683.6 220.2 688.6 220.0 C693.6 219.8 698.6 211.8 703.5 211.8 C708.5 211.8 713.5 218.6 718.5 220.0 C723.4 221.4 728.4 220.0 733.4 220.0 C738.4 220.0 743.3 220.0 748.3 220.0 C753.3 220.0 758.3 220.0 763.2 220.0 C768.2 220.0 773.2 220.0 778.2 220.0 C783.1 220.0 788.1 220.0 793.1 220.0 C798.1 220.0 805.5 220.0 808.0 220.0 L808 220 L32 220 Z" fill="url(#area)"/>
+<path class="line" d="M32.0 220.0 C34.5 216.3 41.9 201.3 46.9 198.1 C51.9 194.9 56.9 200.1 61.8 200.8 C66.8 201.5 71.8 199.2 76.8 202.2 C81.7 205.1 86.7 217.7 91.7 218.6 C96.7 219.5 101.6 208.6 106.6 207.7 C111.6 206.7 116.6 211.3 121.5 213.1 C126.5 215.0 131.5 220.5 136.5 218.6 C141.4 216.8 146.4 203.8 151.4 202.2 C156.4 200.6 161.3 207.7 166.3 209.0 C171.3 210.4 176.3 210.4 181.2 210.4 C186.2 210.4 191.2 208.8 196.2 209.0 C201.1 209.3 206.1 210.4 211.1 211.8 C216.1 213.1 221.0 217.9 226.0 217.3 C231.0 216.6 235.9 209.7 240.9 207.7 C245.9 205.6 250.9 207.2 255.8 204.9 C260.8 202.6 265.8 195.8 270.8 193.9 C275.7 192.1 280.7 192.6 285.7 193.9 C290.7 195.3 295.6 199.7 300.6 202.2 C305.6 204.7 310.6 206.1 315.5 209.0 C320.5 212.0 325.5 221.4 330.5 220.0 C335.4 218.6 340.4 201.7 345.4 200.8 C350.4 199.9 355.3 213.1 360.3 214.5 C365.3 215.9 370.3 209.5 375.2 209.0 C380.2 208.6 385.2 210.9 390.2 211.8 C395.1 212.7 400.1 215.7 405.1 214.5 C410.1 213.4 415.0 204.5 420.0 204.9 C425.0 205.4 429.9 218.2 434.9 217.3 C439.9 216.3 444.9 207.0 449.8 199.4 C454.8 191.9 459.8 169.5 464.8 172.0 C469.7 174.5 474.7 207.7 479.7 214.5 C484.7 221.4 489.6 214.3 494.6 213.1 C499.6 212.0 504.6 207.0 509.5 207.7 C514.5 208.3 519.5 215.9 524.5 217.3 C529.4 218.6 534.4 215.4 539.4 215.9 C544.4 216.3 549.3 219.3 554.3 220.0 C559.3 220.7 564.3 222.7 569.2 220.0 C574.2 217.3 579.2 205.4 584.2 203.5 C589.1 201.7 594.1 209.7 599.1 209.0 C604.1 208.3 609.0 197.6 614.0 199.4 C619.0 201.3 623.9 217.0 628.9 220.0 C633.9 223.0 638.9 219.3 643.8 217.3 C648.8 215.2 653.8 208.3 658.8 207.7 C663.7 207.0 668.7 211.1 673.7 213.1 C678.7 215.2 683.6 220.2 688.6 220.0 C693.6 219.8 698.6 211.8 703.5 211.8 C708.5 211.8 713.5 218.6 718.5 220.0 C723.4 221.4 728.4 220.0 733.4 220.0 C738.4 220.0 743.3 220.0 748.3 220.0 C753.3 220.0 758.3 220.0 763.2 220.0 C768.2 220.0 773.2 220.0 778.2 220.0 C783.1 220.0 788.1 220.0 793.1 220.0 C798.1 220.0 805.5 220.0 808.0 220.0" pathLength="1" fill="none" stroke="#5c7a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="marker">
+  <circle cx="464.8" cy="172.0" r="7" fill="#c6ff1a" opacity=".25" class="pulse"/>
+  <circle cx="464.8" cy="172.0" r="3.5" fill="#5c7a00"/>
+  <text x="464.8" y="160.0" text-anchor="middle" class="best">best week: 35</text>
+</g>
+</svg>
